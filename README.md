@@ -19,7 +19,7 @@
 Toutes les données textuelles proviennent des documents officiels fournis par l'association : *Fiche synthétique de présentation* et *Présentation AMPELA VAGNO* (centralisées dans `src/data/content.ts`).
 
 ## Référencement
-- Le sitemap XML est disponible à `/sitemap.xml` et contient les pages de contenu publiques du site.
+- Le sitemap XML est disponible à `https://www.ampelavagno.org/sitemap.xml` et contient les pages de contenu publiques du site.
 - Le fichier `/robots.txt` indique ce sitemap aux moteurs de recherche. La page utilitaire `/formulaire` n'est pas incluse.
 
 ## Fonctionnalités déjà implémentées
