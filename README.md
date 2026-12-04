@@ -14,7 +14,7 @@
 | `/nos-actions` | Objectif global (ODD1/ODD5), 5 axes d'intervention, 3 AGR (Coiffure/Cuisine/Couture), réalisations & perspectives, galerie photo |
 | `/notre-impact` | Résultats attendus, impacts phase pilote, impacts visés 2027, budget estimatif |
 | `/nous-soutenir` | Façons de soutenir (don, matériel, bénévolat, partenariat), budget, CTA email |
-| `/contact` | Coordonnées, formulaire de contact (ouverture mailto) |
+| `/contact` | Coordonnées, formulaire de contact (ouverture mailto) |   
 
 Toutes les données textuelles proviennent des documents officiels fournis par l'association : *Fiche synthétique de présentation* et *Présentation AMPELA VAGNO* (centralisées dans `src/data/content.ts`).
 
