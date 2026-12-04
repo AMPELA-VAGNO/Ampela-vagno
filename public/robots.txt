@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ampelavagno.org/sitemap.xml
+Sitemap: https://www.ampelavagno.org/sitemap.xml
